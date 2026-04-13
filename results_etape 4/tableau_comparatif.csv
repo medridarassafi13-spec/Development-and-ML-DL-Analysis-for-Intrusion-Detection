@@ -1,0 +1,11 @@
+rank,model,accuracy,precision,recall,f1,balanced_accuracy,mcc,roc_auc,fit_seconds,predict_seconds,pred_mode,threshold
+1,ExtraTrees_500,0.9069,0.9237,0.9119,0.9177,0.9061,0.8107,0.9598,353.197,1.1679,threshold,0.072
+2,RandomForest_300,0.8839,0.9217,0.8699,0.8951,0.8861,0.7669,0.9623,89.471,0.5967,threshold,0.0833
+3,DecisionTree_balanced,0.8105,0.9586,0.6971,0.8072,0.8287,0.6609,0.8289,4.729,0.007,threshold,1.0
+4,LogReg_balanced,0.759,0.9131,0.6373,0.7507,0.7786,0.5638,0.7864,8.488,0.0055,threshold,0.394
+5,LinearSVC_balanced,0.7534,0.9144,0.6253,0.7427,0.774,0.5565,0.7851,7.451,0.0019,threshold,-0.011
+6,SGD_logloss_balanced,0.7506,0.9135,0.6206,0.7391,0.7715,0.5521,0.7763,2.476,0.0073,threshold,0.4448
+7,Perceptron_balanced,0.7498,0.913,0.6196,0.7382,0.7708,0.5507,0.7668,0.558,0.0024,threshold,-24.0692
+8,BernoulliNB,0.7579,0.9625,0.5979,0.7376,0.7836,0.5874,0.9507,0.096,0.0228,threshold,0.2857
+9,RidgeClassifier_balanced,0.7499,0.9235,0.6113,0.7357,0.7722,0.5563,0.8198,1.46,0.002,threshold,0.0908
+10,SGD_hinge_pa1_balanced,0.6983,0.9739,0.483,0.6457,0.7329,0.5125,0.7464,0.693,0.0025,threshold,1.1826
